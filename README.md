@@ -29,12 +29,9 @@ I love turning ideas into real products with strong UI/UX, modern architecture, 
 
 <div align="center">
 
-### 🎮 [Vebox — Saveframe](https://vebox.uz)
-> Free online save file editor & hex viewer. Edit JSON, XML, INI and RPG Maker saves in your browser — files never leave your device.
-
 ---
 
-### 🎵 [Auralis](https://auralis-client.maxmudov8883.workers.dev)
+### 🎵 [Auralis](https://auralis.vebox.uz)
 > A music streaming client powered by SoundCloud's public catalog. Search tracks, queue them up, read synced lyrics — no account required, nothing to install.
 
 ---
